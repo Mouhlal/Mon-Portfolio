@@ -47,12 +47,12 @@ export default function Home() {
               />
             </motion.h2>
             <motion.h2 variants={{ hidden: { opacity: 0, y: 10 }, visible: { opacity: 1, y: 0 } }}>
-              <span className="font-extrabold">Fullstack</span>{" "}
+              <span className="font-extrabold">AI &amp; Data</span>{" "}
               <span
                 className="text-white font-extrabold"
                 style={{ WebkitTextStroke: "1px black" }}
               >
-                Developer
+                Engineering
               </span>
             </motion.h2>
             {/* <motion.h2 variants={{ hidden: { opacity: 0, y: 10 }, visible: { opacity: 1, y: 0 } }}>
@@ -66,10 +66,14 @@ export default function Home() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.5, duration: 1 }}
           >
-            Développeur Full Stack passionné, spécialisé en React.js, Laravel, et Django. 
-            Je conçois des applications modernes et performantes, en cherchant toujours 
-            à améliorer mes compétences et à contribuer à des projets innovants.
+            Étudiant en 5ᵉ année d’ingénierie à l’EMSI, spécialisé en AI &amp; Data Engineering :
+            Machine Learning, LLM &amp; RAG et pipelines de données.
+            Je recherche un stage PFE de 6 mois à partir de février 2027.
           </motion.p>
+
+          <a href="/cv.pdf" download className="inline-block mt-6 bg-black text-white font-semibold px-5 py-3 rounded">
+            Télécharger mon CV
+          </a>
 
           {/* Liens Réseaux Sociaux */}
           <motion.div
