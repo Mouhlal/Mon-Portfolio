@@ -29,16 +29,11 @@ export default function About() {
         </h2>
 
         <p className="text-[#71717A] text-sm/6 lg:text-base mt-5 lg:mt-10">
-          Je m’appelle <span className="font-bold">Mouhlal Akram</span>, 
-          un développeur full-stack passionné spécialisé en <strong>React.js, Laravel et Django</strong>. 
-          Mon objectif est de créer des applications modernes, performantes et adaptées aux besoins des utilisateurs.
+          Je m’appelle <span className="font-bold">Mouhlal Akram</span>, étudiant en <strong>AI &amp; Data Engineering</strong> à l’EMSI Casablanca. Je conçois des solutions qui transforment les données en décisions.
         </p>
 
         <p className="text-[#71717A] text-sm/6 lg:text-base mt-3 lg:mt-5">
-          Mon parcours en développement web a commencé en <strong>2021</strong> et, depuis, 
-          j’ai acquis de l’expérience sur différents projets : 
-          <strong> sites e-commerce, systèmes de gestion scolaire, et applications web interactives</strong>. 
-          J’aime relever de nouveaux défis et apprendre les dernières technologies.
+          Mes projets couvrent le <strong>Machine Learning, les systèmes RAG et multi-agents, et les pipelines Big Data</strong>, avec une base solide en développement full-stack.
         </p>
 
         <p className="text-[#71717A] text-sm/6 lg:text-base mt-3 lg:mt-5">

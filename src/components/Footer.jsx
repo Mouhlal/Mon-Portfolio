@@ -6,7 +6,7 @@ export default function Footer() {
       <img className='invert h-5 lg:h-9' src="/assets/logo.svg" alt="" />
 
       <div className='text-white lg:font-semibold lg:text-sm font-normal text-[10px] text-right lg:space-y-3'>
-       <p>© 2025 Portfolio Personnel</p>
+       <p>© 2026 Portfolio Personnel</p>
       <p>Réalisé par Mouhlal</p>
 
       </div>

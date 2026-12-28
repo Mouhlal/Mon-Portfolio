@@ -8,6 +8,13 @@ import { FaPhone } from "react-icons/fa6";
 
 export default function Contact() {
   const ref = useRef(null);
+  const envoyer = (e) => {
+    e.preventDefault();
+    const d = new FormData(e.target);
+    const corps = `${d.get('message')}\n\n${d.get('nom')} - ${d.get('email')}\n${d.get('site')}`;
+    window.location.href = `mailto:akramemouhlal@gmail.com?subject=${encodeURIComponent('Contact portfolio - ' + d.get('nom'))}&body=${encodeURIComponent(corps)}`;
+  };
+
   const isInView = useInView(ref, { once: true, amount: 0.2 });
 
   return (
@@ -37,27 +44,27 @@ export default function Contact() {
           transition={{ duration: 0.8 }}
           className='lg:w-[40%]'
         >
-          <form className='w-full space-y-3 lg:space-y-5'>
+          <form onSubmit={envoyer} className='w-full space-y-3 lg:space-y-5'>
             <input 
               className='border-2 px-5 py-3 border-black rounded placeholder:text-[#71717A] text-sm w-full' 
               type="text" 
-              placeholder='Votre nom' 
+              placeholder='Votre nom' name='nom' 
               required 
             />
             <input 
               className='border-2 px-5 py-3 border-black rounded placeholder:text-[#71717A] text-sm w-full' 
               type="email" 
-              placeholder='Votre email' 
+              placeholder='Votre email' name='email' 
               required 
             />
             <input 
               className='border-2 px-5 py-3 border-black rounded placeholder:text-[#71717A] text-sm w-full' 
               type="text" 
-              placeholder='Votre site web (si existe)' 
+              placeholder='Votre site web (si existe)' name='site' 
             />
             <textarea 
               className='resize-none border-2 px-5 py-3 h-32 border-black placeholder:text-[#71717A] rounded text-sm w-full' 
-              placeholder='Comment puis-je vous aider ?*'
+              placeholder='Comment puis-je vous aider ?*' name='message' required
             ></textarea>
 
             <motion.div

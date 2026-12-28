@@ -4,34 +4,48 @@ import { motion } from 'framer-motion';
 
 const projets = [
   {
-    id: 1,
-    titre: "Nutstree.ma",
-    description: "Nutstree est une plateforme e-commerce permettant aux clients d'acheter des fruits secs en ligne avec une expérience fluide et sécurisée. Le site propose une interface moderne, une gestion avancée des commandes et un système de paiement en ligne via CMI.",
-    image: "/assets/image.png",
-    lien: "https://nutstree.ma"
+    "titre": "FraudShield",
+    "description": "Plateforme de détection de fraudes financières par Machine Learning, détection d’anomalies et Explainable AI (Django, React).",
+    "lien": "https://github.com/Mouhlal/Fraud-Shield-",
+    "id": 1
   },
   {
-    id: 2,
-    titre: "Absencia",
-    description: "Absencia est une application web complète pour la gestion des absences scolaires. Elle permet de suivre les présences des élèves, de générer des rapports d’absences, et d’alerter automatiquement les parents en cas d’absences répétées.",
-    image: "https://github.com/Mouhlal/Absencia/raw/main/screen/home.png",
-    lien: "https://github.com/Mouhlal/Absencia.git"
+    "titre": "SupplyChain Intelligence",
+    "description": "Plateforme Big Data batch et streaming pour analyser la logistique e-commerce et anticiper les retards de livraison (Kafka, Spark, Delta Lake, Airflow).",
+    "lien": "https://github.com/Mouhlal/Supplychain-intelligence",
+    "id": 2
   },
   {
-    id: 3,
-    titre: "Movies-App",
-    description: "Movies-App est une application web permettant aux utilisateurs de découvrir des films et séries populaires avec leurs détails (titres, affiches, notes, synopsis, etc.)",
-    image: "/assets/img.png",
-    lien: "https://akrmovies.netlify.app/"
+    "titre": "MaintiDoc",
+    "description": "Assistant documentaire agentique et multimodal pour techniciens de maintenance : RAG avec citations et analyse d’images (LangGraph, Qdrant, FastAPI).",
+    "lien": "https://github.com/Mouhlal/MaintiDoc",
+    "id": 3
   },
   {
-    id: 4,
-    titre: "School-Express",
-    description: "School-Express est une application web de gestion du stocks développée avec Laravel et MySQL.qui permet de gérer efficacement les stocks de produits et les informations des employés au sein d’un entreprise (école, établissement , etc.)",
-    image: "/assets/ii.png",
-    lien: "https://github.com/Mouhlal/School-Express.git"
+    "titre": "MediOrient AI",
+    "description": "Système multi-agents d’orientation clinique préliminaire avec validation humaine (LangGraph, FastAPI, React).",
+    "lien": "https://github.com/Mouhlal/MediGraph-AI",
+    "id": 4
   },
-  
+  {
+    "titre": "ALM News Intelligence",
+    "description": "Recherche sémantique et assistant RAG pour les archives du journal Aujourd’hui Le Maroc (FastAPI, Qdrant, React).",
+    "lien": "https://github.com/Mouhlal/ALM_Insight_AI",
+    "id": 5
+  },
+  {
+    "titre": "DataPulse AI",
+    "description": "Analyse automatique de données sans code : nettoyage, visualisations et prédictions à partir de fichiers CSV, Excel ou JSON.",
+    "lien": "https://github.com/Mouhlal/DataPulse-Ai",
+    "id": 6
+  },
+  {
+    "titre": "Nutstree.ma",
+    "description": "Nutstree est une plateforme e-commerce permettant aux clients d'acheter des fruits secs en ligne avec une expérience fluide et sécurisée. Le site propose une interface moderne, une gestion avancée des commandes et un système de paiement en ligne via CMI.",
+    "image": "/assets/image.png",
+    "lien": "https://nutstree.ma",
+    "id": 7
+  }
 ];
 
 export default function Projets() {
@@ -52,11 +66,17 @@ export default function Projets() {
             viewport={{ once: true }}
           >
             <div className="lg:w-[500px] w-full rounded-2xl overflow-hidden">
+              {projet.image ? (
               <img
                 className="w-full h-full hover:scale-105 transition-all duration-500 cursor-pointer object-cover"
                 src={projet.image}
                 alt={projet.titre}
               />
+              ) : (
+                <div className="aspect-video flex items-center justify-center border border-[#3F3F46] rounded-2xl bg-[#18181B] px-6 text-center text-white text-2xl font-extrabold">
+                  {projet.titre}
+                </div>
+              )}
             </div>
 
             <div className="lg:w-1/2 lg:space-y-6 space-y-4">
